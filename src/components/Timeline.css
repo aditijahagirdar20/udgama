@@ -1,0 +1,221 @@
+.timeline-container {
+  padding: 0;
+  max-width: none;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  overflow: visible;
+}
+
+.timeline-wrapper {
+  position: relative;
+  padding: 0;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timeline-title {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 35px;
+  color: #8b5cf6;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: block;
+  visibility: visible;
+  opacity: 1;
+}
+
+.timeline-arrow {
+  position: relative;
+  width: 8px;
+  height: 400px;
+  background: linear-gradient(
+    to bottom,
+    #20B2AA 0%,
+    #20B2AA 20%,
+    #8B4513 20%,
+    #8B4513 40%,
+    #800080 40%,
+    #800080 60%,
+    #000080 60%,
+    #000080 80%,
+    #00CED1 80%,
+    #00CED1 100%
+  );
+  border-radius: 4px;
+  margin: 0 40px;
+  margin-top: 20px;
+}
+
+.timeline-point {
+  position: absolute;
+  left: -6px;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.point-circle {
+  width: 12px;
+  height: 12px;
+  background-color: #000;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 2;
+}
+
+.point-line {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 2px;
+  background-color: #000;
+}
+
+.point-label {
+  position: absolute;
+  left: 60px;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: left;
+  min-width: 120px;
+  max-width: 200px;
+  z-index: 15;
+  padding: 4px 0;
+}
+
+.label-main {
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: #8b5cf6;
+  margin-bottom: 2px;
+  display: block;
+}
+
+.label-sub {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.2;
+  display: block;
+}
+
+/* Override any conflicting styles from registration page */
+.timeline-section .timeline-container {
+  padding: 0;
+  max-width: none;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  overflow: visible;
+}
+
+.timeline-section .timeline-wrapper {
+  position: relative;
+  padding: 0;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timeline-section .timeline-title {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 35px;
+  color: #8b5cf6;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: block;
+  visibility: visible;
+  opacity: 1;
+}
+
+.timeline-section .timeline-point {
+  position: absolute;
+  left: -6px;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.timeline-section .point-label {
+  position: absolute;
+  left: 60px;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: left;
+  min-width: 120px;
+  max-width: 200px;
+  z-index: 15;
+  padding: 4px 0;
+}
+
+.timeline-section .label-main {
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: #8b5cf6;
+  margin-bottom: 2px;
+  display: block;
+}
+
+.timeline-section .label-sub {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.2;
+  display: block;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .timeline-container {
+    padding: 20px 10px;
+  }
+  
+  .timeline-title {
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+  }
+  
+  .timeline-arrow {
+    margin: 0 20px;
+    height: 300px;
+  }
+  
+  .point-label {
+    min-width: 100px;
+    max-width: 150px;
+  }
+  
+  .label-main {
+    font-size: 0.8rem;
+  }
+  
+  .label-sub {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .timeline-arrow {
+    margin: 0 10px;
+    height: 250px;
+  }
+  
+  .point-label {
+    min-width: 80px;
+    max-width: 120px;
+  }
+  
+  .label-main {
+    font-size: 0.7rem;
+  }
+  
+  .label-sub {
+    font-size: 0.6rem;
+  }
+} 
